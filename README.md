@@ -33,7 +33,7 @@ A network-based intrusion detection system built with Suricata on Kali Linux (VM
 ![update](02_update.png)
 
 ### 3. Config test and engine started
-![engine](03_engine_started.png)
+![engine](03_test_and_engine_started.png)
 
 ### 4. Alerts detected
 ![alerts](04_alerts.png)
